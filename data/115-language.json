@@ -2,14 +2,87 @@
   "id": "115-language",
   "title": "115 學年度校內語文競賽",
   "subtitle": "國語文・本土語文・英語文",
-  "published": "2026-11-25",
+  "published": "2026-11-30",
   "items": [
     {
       "title": "二年級硬筆字",
       "grade": "二年級",
       "event": "硬筆字",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "202",
+          "name": "葉○邦",
+          "award": "特優",
+          "order": 1
+        },
+        {
+          "cls": "205",
+          "name": "孔○予",
+          "award": "特優",
+          "order": 1
+        },
+        {
+          "cls": "205",
+          "name": "陳○",
+          "award": "特優",
+          "order": 1
+        },
+        {
+          "cls": "202",
+          "name": "游○勛",
+          "award": "優等",
+          "order": 2
+        },
+        {
+          "cls": "204",
+          "name": "嚴○皓",
+          "award": "優等",
+          "order": 2
+        },
+        {
+          "cls": "204",
+          "name": "陳○晴",
+          "award": "優等",
+          "order": 2
+        },
+        {
+          "cls": "205",
+          "name": "余○霖",
+          "award": "優等",
+          "order": 2
+        },
+        {
+          "cls": "201",
+          "name": "吳○蓁",
+          "award": "佳作",
+          "order": 4
+        },
+        {
+          "cls": "201",
+          "name": "徐○淳",
+          "award": "佳作",
+          "order": 4
+        },
+        {
+          "cls": "201",
+          "name": "吳○婕",
+          "award": "佳作",
+          "order": 4
+        },
+        {
+          "cls": "203",
+          "name": "于○荌",
+          "award": "佳作",
+          "order": 4
+        },
+        {
+          "cls": "204",
+          "name": "楊○安",
+          "award": "佳作",
+          "order": 4
+        }
+      ]
     },
     {
       "title": "三年級硬筆字",
@@ -215,7 +288,7 @@
           "order": 3
         },
         {
-          "cls": "402",
+          "cls": "404",
           "name": "陳○銨",
           "award": "第三名",
           "order": 3
@@ -233,7 +306,38 @@
       "grade": "四年級",
       "event": "臺灣客語朗讀",
       "group": "本土語文",
-      "results": []
+      "results": [
+        {
+          "cls": "404",
+          "name": "鍾○成",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "401",
+          "name": "王○淳",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "402",
+          "name": "葉○姍",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "402",
+          "name": "邱○婷",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "403",
+          "name": "鄭○璇",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     },
     {
       "title": "四年級英語朗讀",
@@ -417,7 +521,38 @@
       "grade": "五年級",
       "event": "臺灣客語朗讀",
       "group": "本土語文",
-      "results": []
+      "results": [
+        {
+          "cls": "501",
+          "name": "劉○珊",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "503",
+          "name": "陳○紘",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "504",
+          "name": "吳○芯",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "501",
+          "name": "吳○然",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "504",
+          "name": "李○守",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     },
     {
       "title": "五六年級英語說故事",
