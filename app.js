@@ -151,16 +151,16 @@
       b.addEventListener('click', function () {
         state.group = b.getAttribute('data-group');
         app.querySelectorAll('.tab').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-        drawBoards(s.done);
+        drawBoards(s.done, true);
       });
     });
     document.getElementById('clsSel').addEventListener('change', function (e) {
-      state.cls = e.target.value; drawBoards(s.done);
+      state.cls = e.target.value; drawBoards(s.done, true);
     });
     drawBoards(s.done);
   }
 
-  function drawBoards(items) {
+  function drawBoards(items, scrollToResults) {
     var box = document.getElementById('boards');
     var shown = items.filter(function (i) {
       if (state.group !== '全部' && i.group !== state.group) return false;
@@ -190,6 +190,8 @@
     document.getElementById('resultCount').textContent = state.cls
       ? state.cls + ' 班共 ' + hits + ' 人次得獎（' + shown.length + ' 個項目）'
       : '顯示 ' + shown.length + ' 個項目、' + people + ' 人次';
+
+    if (scrollToResults) box.scrollIntoView({ behavior: 'auto', block: 'start' });
   }
 
   /* ---------- 路由 ---------- */
