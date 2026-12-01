@@ -145,7 +145,7 @@
       '</div>' +
       '<div class="board-grid" id="boards"></div>' +
       (s.pending && !c.completed ? '<h2 class="section-title"><span class="brush" aria-hidden="true"></span>成績整理中</h2>' +
-        '<div class="pending paper"><p>以下項目成績確認後將陸續公告，敬請期待。</p><ul>' +
+        '<div class="pending paper"><p>以下項目比賽結束、成績確認後將陸續公告，敬請期待。</p><ul>' +
         sortItems(c.items.filter(function (i) { return !i.results.length; })).map(function (i) { return '<li>' + esc(i.title) + '</li>'; }).join('') +
         '</ul></div>' : '');
 

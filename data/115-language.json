@@ -3,7 +3,7 @@
   "title": "115 學年度校內語文競賽",
   "subtitle": "國語文・本土語文・英語文",
   "published": "2026-12-01",
-  "completed": true,
+  "completed": false,
   "items": [
     {
       "title": "二年級硬筆字",
@@ -208,6 +208,48 @@
           "order": 3
         }
       ]
+    },
+    {
+      "title": "四年級字音字形",
+      "grade": "四年級",
+      "event": "字音字形",
+      "group": "國語文",
+      "results": []
+    },
+    {
+      "title": "四年級書法",
+      "grade": "四年級",
+      "event": "書法",
+      "group": "國語文",
+      "results": []
+    },
+    {
+      "title": "四年級作文",
+      "grade": "四年級",
+      "event": "作文",
+      "group": "國語文",
+      "results": []
+    },
+    {
+      "title": "五年級字音字形",
+      "grade": "五年級",
+      "event": "字音字形",
+      "group": "國語文",
+      "results": []
+    },
+    {
+      "title": "五年級書法",
+      "grade": "五年級",
+      "event": "書法",
+      "group": "國語文",
+      "results": []
+    },
+    {
+      "title": "五年級作文",
+      "grade": "五年級",
+      "event": "作文",
+      "group": "國語文",
+      "results": []
     },
     {
       "title": "三年級國語朗讀",
