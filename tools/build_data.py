@@ -36,6 +36,8 @@ def main():
     ap.add_argument("--id", required=True); ap.add_argument("--title", required=True)
     ap.add_argument("--sheet", default="頒獎"); ap.add_argument("--published", required=True)
     ap.add_argument("--subtitle", default="")
+    ap.add_argument("--completed", action="store_true",
+                    help="競賽全部結束：拿掉沒有得獎資料的項目（今年未辦理），網站顯示「圓滿落幕」")
     a = ap.parse_args()
 
     ws = openpyxl.load_workbook(a.xlsx, data_only=True)[a.sheet]
@@ -57,7 +59,7 @@ def main():
                     if isinstance(award, (int, float)):
                         award_text, order = RANK_TEXT.get(int(award), f"第{int(award)}名"), int(award)
                     else:
-                        award_text = str(award).strip(); order = LEVEL_ORDER.get(award_text, 9)
+                        award_text = "" if award is None else str(award).strip(); order = LEVEL_ORDER.get(award_text, 9)
                     results.append({"cls": str(int(cls)), "name": mask(name), "award": award_text, "order": order})
                 r += 1
             m = re.match(r"(.+?年級)(.+)", title)
@@ -78,12 +80,28 @@ def main():
                     if r["name"] == fx["name"] and r["cls"] == fx.get("cls_from", r["cls"]):
                         if "cls_to" in fx: r["cls"] = fx["cls_to"]
                         if "name_to" in fx: r["name"] = fx["name_to"]
+                        if "award_to" in fx:
+                            aw = fx["award_to"]
+                            if isinstance(aw, int):
+                                r["award"], r["order"] = RANK_TEXT.get(aw, f"第{aw}名"), aw
+                            else:
+                                r["award"], r["order"] = aw, LEVEL_ORDER.get(aw, 9)
                         hit = True
                 it["results"].sort(key=lambda x: (x["order"], x["cls"]))
-            print(("已套用更正：" if hit else "⚠️ 找不到要更正的資料：") + f'{fx["item"]} {fx["name"]} {fx.get("cls_from","")}→{fx.get("cls_to","")} {fx.get("name_to","")}')
+            if not hit and "name_to" in fx and any(r["name"] == fx["name_to"] for it in items if it["title"] == fx["item"] for r in it["results"]):
+                print(f'原始 Excel 已更正，免套用：{fx["item"]} {fx["name_to"]}'); continue
+            print(("已套用更正：" if hit else "⚠️ 找不到要更正的資料：") + f'{fx["item"]} {fx["name"]} {fx.get("cls_from","")}→{fx.get("cls_to","")} {fx.get("name_to","")} {fx.get("award_to","")}')
 
+    bad = [(i["title"], r["name"]) for i in items for r in i["results"] if r["award"] in ("None", "")]
+    if bad:
+        print("⚠️ 這些學生沒有名次（請補 Excel 或在 corrections.json 加 award_to）：", bad)
+    if a.completed:
+        dropped = [i["title"] for i in items if not i["results"]]
+        items = [i for i in items if i["results"]]
+        if dropped:
+            print("今年未辦理、已拿掉：", "、".join(dropped))
     data = {"id": a.id, "title": a.title, "subtitle": a.subtitle,
-            "published": a.published, "items": items}
+            "published": a.published, "completed": a.completed, "items": items}
     with open(a.out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, indent=2); f.write("\n")
     done = [i for i in items if i["results"]]

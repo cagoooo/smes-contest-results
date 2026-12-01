@@ -81,14 +81,14 @@
       var s = summarize(c), d = rocDate(c.published);
       var featured = idx === 0;
       return '<a class="notice paper reveal' + (featured ? ' featured' : '') + '" style="animation-delay:' + (idx * 80) + 'ms" href="#/c/' + esc(c.id) + '">' +
-        (featured ? '<span class="notice-new" aria-hidden="true">最新</span>' : '') +
+        (c.completed ? '<span class="notice-new notice-done" aria-hidden="true">圓滿落幕</span>' : featured ? '<span class="notice-new" aria-hidden="true">最新</span>' : '') +
         '<span class="notice-date">' + cnNum(d.y) + '年' + cnCount(d.m) + '月' + cnCount(d.d) + '日</span>' +
         '<div><h2>' + esc(c.title) + '</h2>' +
         (c.subtitle ? '<p class="sub">' + esc(c.subtitle) + '</p>' : '') +
         '<ul class="meta">' +
-        '<li class="chip">已公布 <b>' + s.done.length + '</b> 項</li>' +
+        '<li class="chip">' + (c.completed ? '全部' : '已公布') + ' <b>' + s.done.length + '</b> 項</li>' +
         '<li class="chip">得獎 <b>' + s.people + '</b> 人次</li>' +
-        (s.pending ? '<li class="chip">整理中 ' + s.pending + ' 項</li>' : '') +
+        (c.completed ? '<li class="chip chip-done">🎉 圓滿落幕</li>' : s.pending ? '<li class="chip">整理中 ' + s.pending + ' 項</li>' : '') +
         '</ul>' +
         (featured ? '<ul class="notice-items">' + s.done.map(function (i) { return '<li>' + esc(i.title) + '</li>'; }).join('') + '</ul>' : '') +
         '<span class="go">展卷閱覽</span></div></a>';
@@ -122,11 +122,13 @@
     app.innerHTML =
       '<a class="crumb reveal" href="#/">← 回公告總覽</a>' +
       '<section class="contest-head paper reveal">' +
+      (c.completed ? '<div class="done-seal" aria-hidden="true"><span>圓滿</span><span>落幕</span></div>' : '') +
       '<h1>' + esc(c.title) + '</h1>' +
       (c.subtitle ? '<p class="sub">' + esc(c.subtitle) + '</p>' : '') +
+      (c.completed ? '<p class="done-note">🎉 全部 ' + s.done.length + ' 項成績已公布完畢，競賽圓滿落幕！恭喜得獎的孩子，也謝謝每一位認真參賽的小朋友與用心指導的老師、家長。</p>' : '') +
       '<div class="stats">' +
       '<div class="stat"><div class="n">' + s.people + '</div><div class="l">得獎人次</div></div>' +
-      '<div class="stat"><div class="n">' + s.done.length + '</div><div class="l">已公布項目</div></div>' +
+      '<div class="stat"><div class="n">' + s.done.length + '</div><div class="l">' + (c.completed ? '競賽項目' : '已公布項目') + '</div></div>' +
       '<div class="stat"><div class="n">' + Object.keys(grades).length + '</div><div class="l">參與年級</div></div>' +
       '<div class="stat"><div class="n">' + d.m + '/' + d.d + '</div><div class="l">民國 ' + d.y + ' 年公告</div></div>' +
       '</div>' +
@@ -142,7 +144,7 @@
       '<span class="result-count" id="resultCount" aria-live="polite"></span>' +
       '</div>' +
       '<div class="board-grid" id="boards"></div>' +
-      (s.pending ? '<h2 class="section-title"><span class="brush" aria-hidden="true"></span>成績整理中</h2>' +
+      (s.pending && !c.completed ? '<h2 class="section-title"><span class="brush" aria-hidden="true"></span>成績整理中</h2>' +
         '<div class="pending paper"><p>以下項目成績確認後將陸續公告，敬請期待。</p><ul>' +
         sortItems(c.items.filter(function (i) { return !i.results.length; })).map(function (i) { return '<li>' + esc(i.title) + '</li>'; }).join('') +
         '</ul></div>' : '');

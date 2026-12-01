@@ -2,7 +2,8 @@
   "id": "115-language",
   "title": "115 學年度校內語文競賽",
   "subtitle": "國語文・本土語文・英語文",
-  "published": "2026-11-30",
+  "published": "2026-12-01",
+  "completed": true,
   "items": [
     {
       "title": "二年級硬筆字",
@@ -209,53 +210,42 @@
       ]
     },
     {
-      "title": "四年級字音字形",
-      "grade": "四年級",
-      "event": "字音字形",
-      "group": "國語文",
-      "results": []
-    },
-    {
-      "title": "四年級書法",
-      "grade": "四年級",
-      "event": "書法",
-      "group": "國語文",
-      "results": []
-    },
-    {
-      "title": "四年級作文",
-      "grade": "四年級",
-      "event": "作文",
-      "group": "國語文",
-      "results": []
-    },
-    {
-      "title": "五年級字音字形",
-      "grade": "五年級",
-      "event": "字音字形",
-      "group": "國語文",
-      "results": []
-    },
-    {
-      "title": "五年級書法",
-      "grade": "五年級",
-      "event": "書法",
-      "group": "國語文",
-      "results": []
-    },
-    {
-      "title": "五年級作文",
-      "grade": "五年級",
-      "event": "作文",
-      "group": "國語文",
-      "results": []
-    },
-    {
       "title": "三年級國語朗讀",
       "grade": "三年級",
       "event": "國語朗讀",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "302",
+          "name": "林○香",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "301",
+          "name": "陳○熙",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "303",
+          "name": "黃○諺",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "303",
+          "name": "蕭○程",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "304",
+          "name": "游○甯",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     },
     {
       "title": "四年級臺灣台語朗讀",
@@ -476,7 +466,44 @@
       "grade": "五年級",
       "event": "國語朗讀",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "503",
+          "name": "郭○鑫",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "504",
+          "name": "吳○芯",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "505",
+          "name": "藍○妡",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "501",
+          "name": "張○涵",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "502",
+          "name": "李○承",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "505",
+          "name": "張○勛",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     },
     {
       "title": "五年級臺灣台語朗讀",
@@ -597,7 +624,32 @@
       "grade": "五年級",
       "event": "國語演說",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "502",
+          "name": "王○睿",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "504",
+          "name": "李○守",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "501",
+          "name": "劉○珊",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "503",
+          "name": "陳○紘",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     }
   ]
 }
