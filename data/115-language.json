@@ -2,7 +2,7 @@
   "id": "115-language",
   "title": "115 學年度校內語文競賽",
   "subtitle": "國語文・本土語文・英語文",
-  "published": "2026-12-01",
+  "published": "2026-12-03",
   "completed": false,
   "items": [
     {
@@ -214,14 +214,70 @@
       "grade": "四年級",
       "event": "字音字形",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "402",
+          "name": "劉○宸",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "403",
+          "name": "周○宏",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "403",
+          "name": "蕭○",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "404",
+          "name": "歐○恆",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     },
     {
       "title": "四年級書法",
       "grade": "四年級",
       "event": "書法",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "402",
+          "name": "宋○哲",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "401",
+          "name": "王○淳",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "404",
+          "name": "廖○綸",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "402",
+          "name": "張○泰",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "404",
+          "name": "張○睿",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     },
     {
       "title": "四年級作文",
@@ -235,14 +291,64 @@
       "grade": "五年級",
       "event": "字音字形",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "503",
+          "name": "陳○軒",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "501",
+          "name": "李○崴",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "503",
+          "name": "鄭○潤",
+          "award": "第二名",
+          "order": 2
+        }
+      ]
     },
     {
       "title": "五年級書法",
       "grade": "五年級",
       "event": "書法",
       "group": "國語文",
-      "results": []
+      "results": [
+        {
+          "cls": "504",
+          "name": "楊○芸",
+          "award": "第一名",
+          "order": 1
+        },
+        {
+          "cls": "504",
+          "name": "陳○惠",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "505",
+          "name": "傅○茜",
+          "award": "第二名",
+          "order": 2
+        },
+        {
+          "cls": "501",
+          "name": "吳○彥",
+          "award": "第三名",
+          "order": 3
+        },
+        {
+          "cls": "502",
+          "name": "陳○絜",
+          "award": "第三名",
+          "order": 3
+        }
+      ]
     },
     {
       "title": "五年級作文",
